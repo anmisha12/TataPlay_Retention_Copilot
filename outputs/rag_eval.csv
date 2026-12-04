@@ -1,0 +1,17 @@
+question,expected_file,top1_file,top1_similarity,top3_hit,top1_hit,keyword_file,keyword_score
+My top-up money was deducted but the recharge did not go through. When will I get it back?,recharge_and_refund_policy.txt,recharge_and_refund_policy.txt,0.6365545988082886,True,True,cancellation_policy.txt,2
+I paid cash at a shop and need my money returned. How long does that take?,recharge_and_refund_policy.txt,recharge_and_refund_policy.txt,0.5745006799697876,True,True,recharge_and_refund_policy.txt,3
+I topped up the wrong customer ID by mistake. Can the payment be moved?,recharge_and_refund_policy.txt,recharge_and_refund_policy.txt,0.4385480284690857,True,True,recharge_and_refund_policy.txt,3
+What happens if my automatic payment does not go through?,recharge_and_refund_policy.txt,recharge_and_refund_policy.txt,0.45309513807296753,True,True,cancellation_policy.txt,1
+Can I switch to a cheaper pack right away?,plan_change_policy.txt,plan_change_policy.txt,0.49194979667663574,True,True,retention_offers_policy.txt,1
+How many extra channel packs can I keep at once?,plan_change_policy.txt,plan_change_policy.txt,0.40724313259124756,True,True,plan_change_policy.txt,2
+What does it cost to get an HD capable box if I am on a Standard plan?,plan_change_policy.txt,plan_change_policy.txt,0.6168814301490784,True,True,plan_change_policy.txt,6
+Which discount does a long-term subscriber who is likely to leave get?,retention_offers_policy.txt,retention_offers_policy.txt,0.6119453310966492,True,True,retention_offers_policy.txt,2
+Can a customer take two offers back to back?,retention_offers_policy.txt,retention_offers_policy.txt,0.48215699195861816,True,True,retention_offers_policy.txt,1
+My picture keeps breaking up and freezing. What will the company do first?,technical_support_policy.txt,technical_support_policy.txt,0.333993136882782,True,True,technical_support_policy.txt,2
+How soon does an engineer visit a Premium customer's home?,technical_support_policy.txt,technical_support_policy.txt,0.5397710800170898,True,True,technical_support_policy.txt,2
+What is the fee for not sending the set top box back after closing the account?,cancellation_policy.txt,cancellation_policy.txt,0.5757308602333069,True,True,cancellation_policy.txt,4
+Who won the cricket world cup final?,,recharge_and_refund_policy.txt,0.06939202547073364,False,False,cancellation_policy.txt,0
+Give me a recipe for paneer butter masala.,,plan_change_policy.txt,-0.046614885330200195,False,False,cancellation_policy.txt,0
+Does the company offer a student discount?,,retention_offers_policy.txt,0.2954450845718384,False,False,retention_offers_policy.txt,2
+Is international roaming available on the mobile app?,,plan_change_policy.txt,0.3037024140357971,False,False,cancellation_policy.txt,1
